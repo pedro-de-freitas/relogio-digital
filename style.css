@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(120deg, #ffe53bd8, #ff2525da);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.relogio{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    background-color: transparent;
+    border-radius: 8px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, .4);
+}
+
+.relogio div{
+    flex: 1 1 120px;
+    max-width: 180px;
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    background: rgba(5, 5, 5, .9);
+    box-shadow: 3px 3px 15px rgba(0, 0, 0, .7);
+    border-radius: 8px;
+    letter-spacing: 3px;
+    padding: 15px;
+}
+
+.relogio span{
+    font-weight: bold;
+    font-family: "Orbitron", sans-serif;
+    font-size: clamp(2rem, 8vw, 4rem);
+}
+
+.relogio span.tempo{
+    font-size: clamp(0.7rem, 2vw, 0.9rem);
+    margin-top: 8px;
+}
